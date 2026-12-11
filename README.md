@@ -4,9 +4,6 @@ Christmas Gift
 
 A single-page digital Christmas gift. The person taps a gift box, and ten flower photos play full-screen as colorful ASCII art, one at a time, in random order, forever. Snow falls, Christmas lights twinkle, and slow piano music plays with sleigh bells.
 
-Live page: https://claude.ai/artifact/B27fWnzPNtFuLTDYDrWjpJ
-Main file: `flower_gift.html` (one self-contained file, about 0.45 MB, no external images)
-
 ## What the person sees
 
 1. **Opening screen:** "Merry Christmas" and a glowing red-and-gold gift box. The screen shows no hint of what is inside.
